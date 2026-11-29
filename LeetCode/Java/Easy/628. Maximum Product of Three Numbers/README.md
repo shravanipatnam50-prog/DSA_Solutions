@@ -1,6 +1,6 @@
 # 📝 628. Maximum Product of Three Numbers (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/maximum-product-of-three-numbers/)
+🔗 [Problem Link](https://leetcode.com/problems/maximum-product-of-three-numbers)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -19,7 +19,7 @@ You are given an integer array  `nums` .
 
 Find three numbers whose product is  **maximum**  and return the  **maximum**  product.
 
-**Example 1:**
+OriginalJava **Example 1:**
 
 **Input:**  nums = [1,2,-3]
 
