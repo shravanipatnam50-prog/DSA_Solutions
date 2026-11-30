@@ -1,6 +1,6 @@
 # 📝 415. Add Strings (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/add-strings/?envType=problem-list-v2&envId=math)
+🔗 [Problem Link](https://leetcode.com/problems/add-strings/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -19,7 +19,7 @@ Given two non-negative integers,  `num1`  and  `num2`  represented as string, re
 
 You must solve the problem without using any built-in library for handling large integers (such as  `BigInteger` ). You must also not convert the inputs to integers directly.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: num1 = "11", num2 = "123"
