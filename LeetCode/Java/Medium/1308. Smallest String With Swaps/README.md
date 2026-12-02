@@ -8,8 +8,8 @@
 Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting
 
 ### 🚀 Performance
-- **Runtime:** 74 ms
-- **Memory:** 96.9 MB
+- **Runtime:** 73 ms
+- **Memory:** 96.5 MB
 
 ---
 
