@@ -1,6 +1,6 @@
 # 📝 485. Max Consecutive Ones (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/max-consecutive-ones)
+🔗 [Problem Link](https://leetcode.com/problems/max-consecutive-ones/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -8,8 +8,8 @@
 Array
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 2 ms
+- **Memory:** 52.1 MB
 
 ---
 
@@ -17,7 +17,7 @@ Array
 
 Given a binary array  `nums` , return  *the maximum number of consecutive*  `1`  *'s in the array* .
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [1,1,0,1,1,1]
