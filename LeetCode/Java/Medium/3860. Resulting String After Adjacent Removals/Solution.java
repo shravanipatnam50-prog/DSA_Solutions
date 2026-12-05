@@ -1,3 +1,5 @@
+//brute force
+/*
 class Solution {
     public String resultingString(String s) {
         boolean found=true;
@@ -16,5 +18,35 @@ class Solution {
             }
         }
         return s;
+    }
+}
+*/
+
+class Solution {
+    public String resultingString(String s) 
+    {
+        char[] stack=new char[s.length()];
+        int top=-1;
+        for(int i=0;i<s.length();i++) 
+        {
+            char ch=s.charAt(i);
+            if(top==-1) 
+            {
+                stack[++top]=ch;
+            }
+            else 
+            {
+                int diff=Math.abs(stack[top]-ch);
+                if(diff == 1 || diff == 25) 
+                {
+                    top--;
+                }
+                else 
+                {
+                    stack[++top]=ch;
+                }
+            }
+        }
+        return new String(stack,0,top+1);
     }
 }
