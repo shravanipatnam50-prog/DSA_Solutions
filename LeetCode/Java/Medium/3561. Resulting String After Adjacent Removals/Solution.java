@@ -1,3 +1,5 @@
+//brute force
+/*
 class Solution {
     public String resultingString(String s) {
         boolean found=true;
@@ -18,3 +20,5 @@ class Solution {
         return s;
     }
 }
+*/
+
