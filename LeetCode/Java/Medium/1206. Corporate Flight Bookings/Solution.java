@@ -27,11 +27,13 @@ class Solution {
             int end=book[i][1];
             int seat=book[i][2];
             arr[start-1]+=seat;
-            if(end<n) {
+            if(end<n) 
+            {
                 arr[end]-=seat;
             }
         }
-        for(int i=1;i<n;i++) {
+        for(int i=1;i<n;i++) 
+        {
             arr[i]+=arr[i-1];
         }
         return arr;
