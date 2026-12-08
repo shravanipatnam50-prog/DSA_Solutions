@@ -11,13 +11,9 @@ class Solution {
                 list.add(intervals[i]);
             }
             else {
-                list.get(list.size()-1)[1] = Math.max(
-                    list.get(list.size()-1)[1],
-                    intervals[i][1]
-                );
+                list.get(list.size()-1)[1] = Math.max(list.get(list.size()-1)[1],intervals[i][1]);
             }
         }
-
         return list.toArray(new int[list.size()][]);
     }
 }
