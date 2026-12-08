@@ -8,8 +8,8 @@
 Array
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 1 ms
+- **Memory:** 46.4 MB
 
 ---
 
@@ -25,7 +25,7 @@ Return  `intervals`  *after the insertion* .
 
 **Note**  that you don't need to modify  `intervals`  in-place. You can make a new array and return it.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: intervals = [[1,3],[6,9]], newInterval = [2,5]
