@@ -8,8 +8,8 @@
 Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 1 ms
+- **Memory:** 48.5 MB
 
 ---
 
@@ -17,7 +17,7 @@ Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack
 
 Given  `n`  non-negative integers representing an elevation map where the width of each bar is  `1` , compute how much water it can trap after raining.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
  ![image](https://assets.leetcode.com/uploads/2018/10/22/rainwatertrap.png) 
 
