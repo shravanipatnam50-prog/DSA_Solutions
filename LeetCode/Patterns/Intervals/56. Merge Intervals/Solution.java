@@ -1,12 +1,8 @@
 class Solution {
     public int[][] merge(int[][] intervals) {
-
         Arrays.sort(intervals, (a,b) -> a[0]-b[0]);
-
         ArrayList<int[]> list = new ArrayList<>();
-
         for(int i=0;i<intervals.length;i++) {
-
             if(list.size()==0 || intervals[i][0] > list.get(list.size()-1)[1]) {
                 list.add(intervals[i]);
             }
