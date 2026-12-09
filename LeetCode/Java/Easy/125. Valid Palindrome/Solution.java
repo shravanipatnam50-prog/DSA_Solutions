@@ -5,7 +5,7 @@ class Solution {
         String s1="";
         for(int i=0;i<n;i++)
         {
-            if(s.charAt(i)>='0' && s.charAt(i)<='9')
+            if(s.charAt(i)>='0' && s.charAt(i)<'9')
             {
                 s1=s1+s.charAt(i);
             }
