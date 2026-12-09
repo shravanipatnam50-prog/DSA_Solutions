@@ -1,57 +1,31 @@
 class Solution {
     public boolean isPalindrome(String s) {
+        int n=s.length();
         s=s.toLowerCase();
-        String clean="";
-        for(int i=0;i<s.length();i++)
+        String s1="";
+        for(int i=0;i<n;i++)
         {
-            char ch=s.charAt(i);
-            if(Character.isLetterOrDigit(ch))//remove all spaces,puncuation and special symbols
+            if(s.charAt(i)>='0' && s.charAt(i)<='9')
             {
-                clean+=ch;
+                s1=s1+s.charAt(i);
             }
+            else if(s.charAt(i)>='a' && s.charAt(i)<'z')
+            {
+                s1=s1+s.charAt(i);
+            }
+           
         }
-        int left=0;
-        int right=clean.length()-1;
-        while(left<right)
+        System.out.println(s1);
+        int j=s1.length()-1;
+        
+        for(int i=0;i<s1.length();i++)
         {
-            if(clean.charAt(left) != clean.charAt(right))
+            if(s1.charAt(i)!=s1.charAt(j))
             {
                 return false;
             }
-            left++;
-            right--;
-        }
-        return true;
-    }
-}
-
-/*
-class Solution {
-    public boolean isPalindrome(String s) {
-        s = s.toLowerCase();
-        int i = 0;
-        int j = s.length() - 1;
-        while (i < j) 
-        {
-            char c1 = s.charAt(i);
-            char c2 = s.charAt(j);
-            if (!((c1 >= '0' && c1 <= '9') || (c1 >= 'a' && c1 <= 'z'))) 
-            {
-                i++;
-                continue;
-            }
-            if (!((c2 >= '0' && c2 <= '9') || (c2 >= 'a' && c2 <= 'z'))) 
-            {
-                j--;
-                continue;
-            }
-            if (c1 != c2) 
-            {
-                return false;
-            }
-            i++;
             j--;
         }
         return true;
     }
-}*/
+}
