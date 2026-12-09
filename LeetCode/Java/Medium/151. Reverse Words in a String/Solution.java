@@ -1,4 +1,4 @@
-class Solution {
+/* class Solution {
     public String reverseWords(String s) {
         String ans = "";
         int i = s.length() - 1;
@@ -29,5 +29,23 @@ class Solution {
         }
 
         return ans;
+    }
+} */
+
+class Solution {
+    public String reverseWords(String s) {
+        s=s.trim();
+        String[] ss=s.split("\\s+");
+        int i=0;
+        int j=ss.length-1;
+        while(i<j) 
+        {
+            String temp=ss[i];
+            ss[i]=ss[j];
+            ss[j]=temp;
+            i++;
+            j--;
+        }
+        return String.join(" ",ss);
     }
 }
