@@ -9,7 +9,7 @@ String
 
 ### 🚀 Performance
 - **Runtime:** 18 ms
-- **Memory:** 46.1 MB
+- **Memory:** 45.9 MB
 
 ---
 
