@@ -1,7 +1,7 @@
 class Solution {
     public boolean isPalindrome(String s) {
-        int n=s.length();
         s=s.toLowerCase();
+        int n=s.length();
         String s1="";
         for(int i=0;i<n;i++)
         {
@@ -23,6 +23,7 @@ class Solution {
             if(s1.charAt(i)!=s1.charAt(j))
             {
                 return false;
+                
             }
             j--;
         }
