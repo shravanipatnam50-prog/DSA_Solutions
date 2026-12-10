@@ -34,7 +34,7 @@
     }
 } */
 
-class Solution {
+/* class Solution {
     public void rotate(int[] nums, int k) {
         k=k%nums.length;
 
@@ -57,6 +57,21 @@ class Solution {
             int temp=nums[left];
             nums[left]=nums[right];
             nums[right]=temp;
+        }
+    }
+} */
+
+class Solution {
+    public void rotate(int[] nums, int k) {
+        int n=nums.length;
+        for(int i=0;i<k;i++)
+        {
+            int temp=nums[n-1];
+            for(int j=n-1;j>0;j--)
+            {
+                nums[j]=nums[j-1];
+            }
+            nums[0]=temp;
         }
     }
 }
