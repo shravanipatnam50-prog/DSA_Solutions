@@ -1,0 +1,55 @@
+
+class Solution {
+    public int largestRectangleArea(int[] arr) {
+        int n = arr.length;
+        ArrayList<Integer> pse = new ArrayList<>();
+        ArrayList<Integer> nse = new ArrayList<>();
+        Stack<Integer> st = new Stack<>();
+        // Find Previous Smaller Element index
+        for(int i = 0; i < n; i++)
+        {
+            while(!st.isEmpty() && arr[st.peek()] >= arr[i])
+            {
+                st.pop();
+            }
+            if(st.isEmpty())
+            {
+                pse.add(-1);
+            }
+            else
+            {
+                pse.add(st.peek());
+            }
+            st.push(i);
+        }
+        st.clear();
+        // Find Next Smaller Element index
+        for(int i = n-1; i >= 0; i--)
+        {
+            while(!st.isEmpty() && arr[st.peek()] >= arr[i])
+            {
+                st.pop();
+            }
+            if(st.isEmpty())
+            {
+                nse.add(n);
+            }
+            else
+            {
+                nse.add(st.peek());
+            }
+            st.push(i);
+        }
+
+        // Calculate maximum area
+        int max = 0;
+        for(int i = 0; i < n; i++)
+        {
+            int width = nse.get(n-1-i) - pse.get(i) - 1;
+            int area = arr[i] * width;
+            max = Math.max(max, area);
+        }
+
+        return max;
+    }
+}
