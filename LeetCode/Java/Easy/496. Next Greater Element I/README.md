@@ -9,7 +9,7 @@ Array, Hash Table, Stack, Monotonic Stack
 
 ### 🚀 Performance
 - **Runtime:** 2 ms
-- **Memory:** 45.4 MB
+- **Memory:** 44.7 MB
 
 ---
 
