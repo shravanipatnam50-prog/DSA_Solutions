@@ -59,18 +59,14 @@ class Solution {
 class Solution {
     public int largestRectangleArea(int[] arr) {
         int n = arr.length;
-
         ArrayList<Integer> pse = new ArrayList<>();
         ArrayList<Integer> nse = new ArrayList<>();
-
         Stack<Integer> st = new Stack<>();
-
         for(int i = 0; i < n; i++)
         {
             pse.add(-1);
             nse.add(n);
         }
-
         // PSE indices
         for(int i = 0; i < n; i++)
         {
@@ -78,15 +74,12 @@ class Solution {
             {
                 st.pop();
             }
-
             if(!st.isEmpty())
             {
                 pse.set(i, st.peek());
             }
-
             st.push(i);
         }
-
         st.clear();
 
         // NSE indices
@@ -96,28 +89,21 @@ class Solution {
             {
                 st.pop();
             }
-
             if(!st.isEmpty())
             {
                 nse.set(i, st.peek());
             }
-
             st.push(i);
         }
-
         int max = 0;
-
         for(int i = 0; i < n; i++)
         {
             int l = pse.get(i);
             int r = nse.get(i);
-
-            int width = r - l - 1;
+            int width = r-1-1;
             int area = arr[i] * width;
-
             max = Math.max(max, area);
         }
-
         return max;
     }
 }
