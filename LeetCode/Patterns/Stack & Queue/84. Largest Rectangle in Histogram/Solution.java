@@ -55,8 +55,7 @@ class Solution {
 }
  */
 
- 
-class Solution {
+ class Solution {
     public int largestRectangleArea(int[] arr) {
         int n = arr.length;
 
