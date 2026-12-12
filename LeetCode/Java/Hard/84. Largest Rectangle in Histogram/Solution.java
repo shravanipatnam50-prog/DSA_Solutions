@@ -54,7 +54,7 @@ class Solution {
     }
 }
  */
-
+/*
  class Solution {
     public int largestRectangleArea(int[] arr) {
         int n = arr.length;
@@ -115,6 +115,46 @@ class Solution {
             int area = arr[i] * width;
 
             max = Math.max(max, area);
+        }
+
+        return max;
+    }
+}*/
+
+class Solution {
+    public int largestRectangleArea(int[] heights) {
+        int n = heights.length;
+        Stack<Integer> st = new Stack<>();
+        int max = 0;
+
+        for(int i = 0; i <= n; i++) {
+            int curr;
+
+            if(i == n) {
+                curr = 0;
+            } else {
+                curr = heights[i];
+            }
+
+            while(!st.isEmpty() && heights[st.peek()] > curr) {
+                int height = heights[st.pop()];
+
+                int right = i;
+                int left;
+
+                if(st.isEmpty()) {
+                    left = -1;
+                } else {
+                    left = st.peek();
+                }
+
+                int width = right - left - 1;
+                int area = height * width;
+
+                max = Math.max(max, area);
+            }
+
+            st.push(i);
         }
 
         return max;
