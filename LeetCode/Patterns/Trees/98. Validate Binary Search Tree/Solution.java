@@ -1,12 +1,13 @@
 class Solution {
+    long prev = Long.MIN_VALUE;
     public boolean isValidBST(TreeNode root) {
-        return check(root, Long.MIN_VALUE, Long.MAX_VALUE);
+        return inorder(root);
     }
-    public boolean check(TreeNode root, long minVal, long maxVal) {
+    boolean inorder(TreeNode root) {
         if(root == null) return true;
-        if(root.val <= minVal || root.val >= maxVal) {
-            return false;
-        }
-        return check(root.left, minVal, root.val) && check(root.right, root.val, maxVal);
+        if(!inorder(root.left)) return false;
+        if(root.val <= prev) return false;
+        prev = root.val;
+        return inorder(root.right);
     }
 }
