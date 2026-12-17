@@ -1,3 +1,5 @@
+//Brute force
+/*
 class Solution {
     public int maxAbsoluteSum(int[] nums) {
         int max = 0;
@@ -11,7 +13,8 @@ class Solution {
         return max;
     }
 }
-/* class Solution {
+*/
+class Solution {
     public int maxAbsoluteSum(int[] nums) 
     {
         int max=0;
@@ -25,4 +28,4 @@ class Solution {
         }
         return ans;
     }
-} */
+} 
