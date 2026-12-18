@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 33 / 238 (13.9%)
+- **Completed:** 35 / 238 (14.7%)
 
 ---
 
@@ -241,7 +241,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] GCD of Strings
 - [ ] Validate IP Address
 - [x] [Largest Number](./Java/Medium/179. Largest Number/)
-- [ ] Decode String
+- [x] [Decode String](./Java/Medium/394. Decode String/)
 - [ ] Maximum Product of Word Lengths
 - [ ] Flip Bit
 - [ ] Maximum Number of Balloons
@@ -298,7 +298,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Baseball Game](./Java/Easy/682. Baseball Game/)
 - [ ] Longest Valid Parentheses
 - [x] [Valid Parentheses](./Java/Easy/20. Valid Parentheses/)
-- [ ] Decode String
+- [x] [Decode String](./Java/Medium/394. Decode String/)
 - [ ] 132 Pattern
 - [x] [Next Greater Element I](./Java/Easy/496. Next Greater Element I/)
 - [ ] Next Greater Element II
