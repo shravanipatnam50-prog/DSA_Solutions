@@ -9,7 +9,7 @@ Array, Dynamic Programming, Greedy, Sorting
 
 ### 🚀 Performance
 - **Runtime:** 45 ms
-- **Memory:** 115.3 MB
+- **Memory:** 115.1 MB
 
 ---
 
