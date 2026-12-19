@@ -1,3 +1,26 @@
+class Solution {
+    public int minAddToMakeValid(String s) {
+        Stack<Character> st = new Stack<>();
+
+        for(int i = 0; i < s.length(); i++) {
+            char ch = s.charAt(i);
+
+            if(ch == '(') {
+                st.push(ch);
+            }
+            else {
+                if(!st.isEmpty()) {
+                    st.pop();
+                }
+                else {
+                    st.push(ch);
+                }
+            }
+        }
+
+        return st.size();
+    }
+}
 //counter method
 
 /*
@@ -25,6 +48,7 @@ class Solution {
 */
 
 //two pointer approach
+/*
 class Solution {
     public int minAddToMakeValid(String s) {
         int open = 0;
@@ -47,3 +71,4 @@ class Solution {
         return ans;
     }
 }
+*/
