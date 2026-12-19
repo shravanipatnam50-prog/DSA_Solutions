@@ -118,7 +118,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Walls and Gates
 - [ ] Course Schedule
 - [ ] Course Schedule II
-- [x] [Redundant Connection](./Java/Medium/Redundant Connection/)
+- [x] [Redundant Connection](./Java/Medium/684. Redundant Connection/)
 - [ ] Number of Connected Components in an Undirected Graph
 - [ ] Graph Valid Tree
 - [ ] Word Ladder
