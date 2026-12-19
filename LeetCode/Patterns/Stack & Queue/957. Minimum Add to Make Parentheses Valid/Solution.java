@@ -1,6 +1,5 @@
 //counter method
 
-/*
 class Solution {
     public int minAddToMakeValid(String s) {
         int n = s.length();
@@ -22,9 +21,10 @@ class Solution {
         return ans;
     }
 }
-*/
+
 
 //two pointer approach
+/*
 class Solution {
     public int minAddToMakeValid(String s) {
         int open = 0;
@@ -47,3 +47,4 @@ class Solution {
         return ans;
     }
 }
+*/
