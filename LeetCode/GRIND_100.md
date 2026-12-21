@@ -86,7 +86,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 ### 📂 Graph & Trie
 - [ ] Number of Islands
 - [ ] Course Schedule
-- [x] [Implement Trie (Prefix Tree)](./Java/Medium/Implement Trie Prefix Tree/)
+- [x] [Implement Trie (Prefix Tree)](./Java/Medium/208. Implement Trie Prefix Tree/)
 
 ### 📂 Dynamic Programming
 - [x] [Climbing Stairs](./Java/Easy/70. Climbing Stairs/)

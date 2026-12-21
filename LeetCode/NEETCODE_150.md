@@ -84,7 +84,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Serialize and Deserialize Binary Tree
 
 ### 📂 Tries
-- [x] [Implement Trie (Prefix Tree)](./Java/Medium/Implement Trie Prefix Tree/)
+- [x] [Implement Trie (Prefix Tree)](./Java/Medium/208. Implement Trie Prefix Tree/)
 - [ ] Design Add and Search Words Data Structure
 - [ ] Word Search II
 
