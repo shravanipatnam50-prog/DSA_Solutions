@@ -8,8 +8,8 @@
 Hash Table, String, Design, Trie
 
 ### 🚀 Performance
-- **Runtime:** 85 ms
-- **Memory:** 61.7 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
