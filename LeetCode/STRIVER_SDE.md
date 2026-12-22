@@ -97,7 +97,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Longest Increasing Subsequence](./Java/Medium/Longest Increasing Subsequence/)
 - [ ] Longest Common Subsequence
 - [ ] 01 Knapsack
-- [x] [Edit Distance](./Java/Medium/Edit Distance/)
+- [x] [Edit Distance](./Java/Medium/72. Edit Distance/)
 - [ ] Coin Change
 - [ ] Partition Equal Subset Sum
 
