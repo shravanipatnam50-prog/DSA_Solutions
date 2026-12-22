@@ -138,7 +138,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Partition Equal Subset Sum
 
 ### 📂 2-D Dynamic Programming
-- [x] [Unique Paths](./Java/Medium/62. Unique Paths/)
+- [x] [Unique Paths](./Java/Medium/Unique Paths/)
 - [ ] Longest Common Subsequence
 - [ ] Best Time to Buy and Sell Stock with Cooldown
 - [ ] Coin Change II
