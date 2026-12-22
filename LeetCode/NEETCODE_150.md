@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 36 / 150 (24.0%)
+- **Completed:** 37 / 150 (24.7%)
 
 ---
 
@@ -113,7 +113,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Clone Graph
 - [x] [Max Area of Island](./Java/Medium/695. Max Area of Island/)
 - [ ] Pacific Atlantic Water Flow
-- [ ] Surrounded Regions
+- [x] [Surrounded Regions](./Java/Medium/130. Surrounded Regions/)
 - [x] [Rotting Oranges](./Java/Medium/1036. Rotting Oranges/)
 - [ ] Walls and Gates
 - [ ] Course Schedule
