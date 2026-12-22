@@ -1,20 +1,21 @@
 class Solution {
-    public int find(int[] nums, int idx, int sum, int target) 
+    //int count=0;
+    int find(int nums[],int target,int idx,int sum)
     {
-        if (idx == nums.length) 
+        if(idx>=nums.length)
         {
-            if (sum == target) 
+            if(sum==target)
             {
                 return 1;
             }
-            return 0;
+            else
+            {
+                return 0;
+            }
         }
-        int positive = find(nums, idx + 1, sum + nums[idx], target);
-        int negative = find(nums, idx + 1, sum - nums[idx], target);
-        return positive + negative;
+        return find(nums,target,idx+1,sum-nums[idx])+find(nums,target,idx+1,sum+nums[idx]);
     }
-    public int findTargetSumWays(int[] nums, int target) 
-    {
-        return find(nums, 0, 0, target);
+    public int findTargetSumWays(int[] nums, int target) {
+        return find(nums,target,0,0);
     }
 }
