@@ -3,7 +3,7 @@
 Track your progress on the Striver's SDE Sheet top interview problems.
 
 ## Progress
-- **Completed:** 20 / 76 (26.3%)
+- **Completed:** 21 / 76 (27.6%)
 
 ---
 
@@ -97,7 +97,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Longest Increasing Subsequence](./Java/Medium/Longest Increasing Subsequence/)
 - [ ] Longest Common Subsequence
 - [ ] 01 Knapsack
-- [ ] Edit Distance
+- [x] [Edit Distance](./Java/Medium/Edit Distance/)
 - [ ] Coin Change
 - [ ] Partition Equal Subset Sum
 
