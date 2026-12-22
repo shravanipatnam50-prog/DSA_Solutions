@@ -1,6 +1,6 @@
 # 📝 Delete Operation for Two Strings (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/delete-operation-for-two-strings)
+🔗 [Problem Link](https://leetcode.com/problems/delete-operation-for-two-strings/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
