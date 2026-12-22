@@ -134,7 +134,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Coin Change
 - [x] [Maximum Product Subarray](./Java/Medium/152. Maximum Product Subarray/)
 - [ ] Word Break
-- [x] [Longest Increasing Subsequence](./Java/Medium/Longest Increasing Subsequence/)
+- [x] [Longest Increasing Subsequence](./Java/Medium/300. Longest Increasing Subsequence/)
 - [ ] Partition Equal Subset Sum
 
 ### 📂 2-D Dynamic Programming
