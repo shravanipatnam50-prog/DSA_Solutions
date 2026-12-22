@@ -95,7 +95,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Longest Increasing Subsequence](./Java/Medium/Longest Increasing Subsequence/)
 - [x] [House Robber](./Java/Medium/198. House Robber/)
 - [ ] Partition Equal Subset Sum
-- [x] [Edit Distance](./Java/Medium/72. Edit Distance/)
+- [x] [Edit Distance](./Java/Medium/Edit Distance/)
 - [x] [Unique Paths](./Java/Medium/62. Unique Paths/)
 - [ ] Minimum Path Sum
 - [x] [Target Sum](./Java/Medium/494. Target Sum/)
