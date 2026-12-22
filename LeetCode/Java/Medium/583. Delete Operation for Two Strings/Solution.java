@@ -61,16 +61,13 @@ class Solution {
         }
         return solve(word1, word2, 0, 0, dp);
     }
-}*/ */
+}*/ 
 
 class Solution {
     public int minDistance(String word1, String word2) {
-
         int n = word1.length();
         int m = word2.length();
-
         int dp[][] = new int[n + 1][m + 1];
-
         // If word2 is empty, delete all characters from word1
         for (int i = 0; i <= n; i++) {
             dp[i][0] = i;
