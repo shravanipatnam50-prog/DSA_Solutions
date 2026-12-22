@@ -1,36 +1,54 @@
-//DES
 class Solution {
     public int numIslands(char[][] grid) {
-        int n=grid.length;
-        int m=grid[0].length;
-        int count=0;
-        for (int i = 0; i < n; i++) 
-        {
-            for (int j = 0; j < m; j++) {
-                if (grid[i][j] == '1') {
+
+        int m = grid.length;
+        int n = grid[0].length;
+
+        int count = 0;
+
+        int[] dr = {-1, 1, 0, 0};
+        int[] dc = {0, 0, -1, 1};
+
+        for(int i = 0; i < m; i++) {
+
+            for(int j = 0; j < n; j++) {
+
+                if(grid[i][j] == '1') {
+
                     count++;
-                    dfs(grid, i, j);
+
+                    Queue<int[]> q = new LinkedList<>();
+
+                    q.add(new int[]{i, j});
+
+                    grid[i][j] = '0';
+
+                    while(!q.isEmpty()) {
+
+                        int[] cell = q.poll();
+
+                        int row = cell[0];
+                        int col = cell[1];
+
+                        for(int k = 0; k < 4; k++) {
+
+                            int newRow = row + dr[k];
+                            int newCol = col + dc[k];
+
+                            if(newRow >= 0 && newRow < m &&
+                               newCol >= 0 && newCol < n &&
+                               grid[newRow][newCol] == '1') {
+
+                                grid[newRow][newCol] = '0';
+
+                                q.add(new int[]{newRow, newCol});
+                            }
+                        }
+                    }
                 }
             }
         }
+
         return count;
-    }
-    public void dfs(char[][] grid, int i, int j) {
-        // Check boundaries
-        if (i < 0 || j < 0 ||
-            i >= grid.length || j >= grid[0].length) {
-            return;
-        }
-        // Stop if water or already visited
-        if (grid[i][j] == '0') {
-            return;
-        }
-        // Mark as visited
-        grid[i][j] = '0';
-        // Explore four directions
-        dfs(grid, i - 1, j); // Up
-        dfs(grid, i + 1, j); // Down
-        dfs(grid, i, j - 1); // Left
-        dfs(grid, i, j + 1); // Right
     }
 }
