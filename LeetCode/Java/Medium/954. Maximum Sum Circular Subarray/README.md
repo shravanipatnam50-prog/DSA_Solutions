@@ -8,8 +8,8 @@
 Array, Divide and Conquer, Dynamic Programming, Queue, Monotonic Queue
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 8 ms
+- **Memory:** 50.5 MB
 
 ---
 
