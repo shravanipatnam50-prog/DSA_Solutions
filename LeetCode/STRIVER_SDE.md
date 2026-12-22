@@ -26,7 +26,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Pow(x, n)
 - [ ] Majority Element
 - [ ] Majority Element II
-- [x] [Unique Paths](./Java/Medium/Unique Paths/)
+- [x] [Unique Paths](./Java/Medium/62. Unique Paths/)
 - [x] [Two Sum](./Java/Easy/1. Two Sum/)
 - [x] [4Sum](./Java/Medium/18. 4Sum/)
 - [ ] Longest Consecutive Sequence
