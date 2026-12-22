@@ -8,8 +8,8 @@
 Array, Sorting, Heap (Priority Queue), Simulation, Prefix Sum
 
 ### 🚀 Performance
-- **Runtime:** 3 ms
-- **Memory:** 46 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
