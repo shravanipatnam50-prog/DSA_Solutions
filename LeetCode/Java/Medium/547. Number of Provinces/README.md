@@ -8,8 +8,8 @@
 Depth-First Search, Breadth-First Search, Union-Find, Graph Theory
 
 ### 🚀 Performance
-- **Runtime:** 5 ms
-- **Memory:** 49.5 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
