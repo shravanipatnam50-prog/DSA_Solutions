@@ -8,8 +8,8 @@
 Linked List, Two Pointers, Stack
 
 ### 🚀 Performance
-- **Runtime:** 10 ms
-- **Memory:** 115.3 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
