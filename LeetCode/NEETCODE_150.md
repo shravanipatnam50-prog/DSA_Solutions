@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 38 / 150 (25.3%)
+- **Completed:** 39 / 150 (26.0%)
 
 ---
 
@@ -116,7 +116,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Surrounded Regions](./Java/Medium/130. Surrounded Regions/)
 - [x] [Rotting Oranges](./Java/Medium/1036. Rotting Oranges/)
 - [ ] Walls and Gates
-- [ ] Course Schedule
+- [x] [Course Schedule](./Java/Medium/Course Schedule/)
 - [ ] Course Schedule II
 - [x] [Redundant Connection](./Java/Medium/684. Redundant Connection/)
 - [ ] Number of Connected Components in an Undirected Graph
