@@ -8,7 +8,7 @@
 Linked List, Recursion
 
 ### 🚀 Performance
-- **Runtime:** 96 ms
+- **Runtime:** 3 ms
 - **Memory:** 45.6 MB
 
 ---
