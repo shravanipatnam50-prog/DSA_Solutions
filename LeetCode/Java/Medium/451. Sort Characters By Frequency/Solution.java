@@ -9,11 +9,10 @@ class Solution {
         ArrayList<Character> al=new ArrayList<>(hm.keySet());
         Collections.sort(al,(a,b)->hm.get(b)-hm.get(a));
         StringBuilder ans=new StringBuilder();
-        for(Character ch:al) 
-        {
-            int freq=hm.get(ch);
-            for(int i=0;i<freq;i++) 
-            {
+        for (int i = 0; i < al.size(); i++) {
+            char ch = al.get(i);
+            int frequency = hm.get(ch);
+            for (int j = 0; j < frequency; j++) {
                 ans.append(ch);
             }
         }
