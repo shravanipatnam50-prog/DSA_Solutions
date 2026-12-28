@@ -3,6 +3,7 @@ class Solution {
         int n = lights.length;
         int[] diff = new int[n + 1];
 
+        // Step 1: Mark existing bulb coverage
         for (int i = 0; i < n; i++) {
             if (lights[i] > 0) {
                 int left = Math.max(0, i - lights[i]);
@@ -13,20 +14,24 @@ class Solution {
             }
         }
 
+        // Step 2: Greedily install additional bulbs
         int count = 0;
         int active = 0;
+        int extraRight = -1;
 
         for (int i = 0; i < n; i++) {
             active += diff[i];
 
-            if (active == 0) {
-                count++;
-                active = 1;
-
-                if (i + 2 <= n) {
-                    diff[i + 2]--;
-                }
+            // Already illuminated
+            if (active > 0 || i <= extraRight) {
+                continue;
             }
+
+            // Install a bulb at i + 1
+            count++;
+
+            int position = Math.min(n - 1, i + 1);
+            extraRight = position + 1;
         }
 
         return count;
