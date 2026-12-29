@@ -8,8 +8,8 @@
 Array, Dynamic Programming, Bit Manipulation, Graph Theory, Topological Sort, Bitmask
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 419 ms
+- **Memory:** 153.7 MB
 
 ---
 
