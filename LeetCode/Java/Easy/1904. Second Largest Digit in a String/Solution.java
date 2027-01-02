@@ -1,5 +1,4 @@
-
-class Solution {
+/* class Solution {
     public int secondHighest(String s) {
         int[] arr = new int[10];
 
@@ -24,5 +23,33 @@ class Solution {
         }
 
         return -1;
+    }
+}
+ */
+
+
+class Solution {
+    public int secondHighest(String s) {
+        Stack<Integer> st = new Stack<>();
+
+        for (int i = 0; i < s.length(); i++) {
+            char ch = s.charAt(i);
+
+            if (Character.isDigit(ch)) {
+                int num = ch - '0';
+
+                if (!st.contains(num)) {
+                    st.push(num);
+                }
+            }
+        }
+
+        if (st.size() < 2) {
+            return -1;
+        }
+
+        Collections.sort(st);
+
+        return st.get(st.size() - 2);
     }
 }
